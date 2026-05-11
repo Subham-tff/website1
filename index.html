@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AstraForge: Movie-Grade WebGL Experience</title>
+    <meta
+      name="description"
+      content="A cinematic scroll-driven WebGL website with multiple visual worlds, shader effects, particles, portals, and high-impact motion."
+    />
+    <link rel="preconnect" href="https://unpkg.com" />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://unpkg.com/three@0.164.1/build/three.module.js"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <main class="experience" aria-label="AstraForge cinematic website">
+      <canvas id="scene" aria-hidden="true"></canvas>
+      <div class="nebula-overlay" aria-hidden="true"></div>
+      <div class="film-grain" aria-hidden="true"></div>
+      <div class="lens-mask" aria-hidden="true"></div>
+      <div class="chapter-progress" aria-hidden="true">
+        <i></i>
+      </div>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="brand" href="#chapter-0" aria-label="AstraForge home">
+          <span class="brand-mark"></span>
+          AstraForge
+        </a>
+        <div class="nav-actions">
+          <button class="icon-button" id="reduceMotion" type="button" aria-label="Toggle calmer motion">
+            <span class="button-icon">M</span>
+          </button>
+          <button class="icon-button" id="boostScene" type="button" aria-label="Boost scene intensity">
+            <span class="button-icon">*</span>
+          </button>
+        </div>
+      </nav>
+
+      <aside class="scene-dial" aria-label="Scene chapters">
+        <a href="#chapter-0" aria-label="Open ignition chapter"></a>
+        <a href="#chapter-1" aria-label="Open portal chapter"></a>
+        <a href="#chapter-2" aria-label="Open forge chapter"></a>
+        <a href="#chapter-3" aria-label="Open orbital chapter"></a>
+        <a href="#chapter-4" aria-label="Open finale chapter"></a>
+      </aside>
+
+      <section class="chapter hero" id="chapter-0" data-scene="0">
+        <div class="copy-stack">
+          <p class="kicker">Realtime cinematic web system</p>
+          <h1>A cinematic ride from asphalt to orbit.</h1>
+          <p class="summary">
+            Scroll slowly. The experience begins with a concept car entering a neon runway, launches into
+            the sky, breaks through the atmosphere, reaches space, and ends inside a luminous aura field.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-action" href="#chapter-1">Start the sequence</a>
+            <a class="secondary-action" href="#chapter-3">Jump to orbit</a>
+          </div>
+        </div>
+
+        <div class="telemetry" aria-label="Live telemetry">
+          <div>
+            <span>Scene</span>
+            <strong id="sceneName">Car Entry</strong>
+          </div>
+          <div>
+            <span>Charge</span>
+            <strong id="coreStatus">97%</strong>
+          </div>
+          <div>
+            <span>FPS</span>
+            <strong id="fpsReadout">60</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter split" id="chapter-1" data-scene="1">
+        <div class="copy-stack compact">
+          <p class="kicker">Chapter 01 / Runway ignition</p>
+          <h2>The car enters like a launch sequence.</h2>
+          <p>
+            The camera tracks a low-slung concept car across a complete neon runway with light walls,
+            motion streaks, and a charged gateway pulling the road forward.
+          </p>
+        </div>
+        <div class="mission-panel">
+          <span>Visual stack</span>
+          <strong>Car silhouette, runway grid, light tunnel</strong>
+          <p>The road, side pylons, headlights, and gateway create one complete opening shot.</p>
+        </div>
+      </section>
+
+      <section class="chapter split alt" id="chapter-2" data-scene="2">
+        <div class="mission-panel hot">
+          <span>Sky ascent</span>
+          <strong>Cloud bands, sun shafts, vertical lift</strong>
+          <p>The runway disappears into a bright aerial world with layered clouds and rising light trails.</p>
+        </div>
+        <div class="copy-stack compact">
+          <p class="kicker">Chapter 02 / Sky climb</p>
+          <h2>The car breaks into the sky.</h2>
+          <p>
+            This is a new environment, not a tinted copy: cloud layers, aerial depth, warm sunlight,
+            lift trails, and a higher camera angle replace the road completely.
+          </p>
+        </div>
+      </section>
+
+      <section class="chapter split" id="chapter-3" data-scene="3">
+        <div class="copy-stack compact">
+          <p class="kicker">Chapter 03 / Space arrival</p>
+          <h2>The sky opens into orbit.</h2>
+          <p>
+            The ascent becomes a clean space composition with a planet, orbital rings, satellite marks,
+            star particles, and calm premium camera movement.
+          </p>
+        </div>
+        <div class="systems-grid">
+          <article>
+            <span>01</span>
+            <strong>Car-to-sky-to-space journey</strong>
+          </article>
+          <article>
+            <span>02</span>
+            <strong>Complete horizons and depth</strong>
+          </article>
+          <article>
+            <span>03</span>
+            <strong>Premium aura and staging</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="chapter finale" id="chapter-4" data-scene="4">
+        <div class="copy-stack">
+          <p class="kicker">Finale / Aura field</p>
+          <h2>A final brand aura, built like a reveal shot.</h2>
+          <p>
+            The final chapter surrounds the viewer with a glowing aura ring, crystal forms, vertical light
+            pillars, particles, and a polished command surface ready for a serious company presentation.
+          </p>
+          <div class="meter-list">
+            <div class="meter"><span>Particle storm</span><i style="--value: 96%"></i></div>
+            <div class="meter"><span>Portal charge</span><i style="--value: 94%"></i></div>
+            <div class="meter"><span>Camera drama</span><i style="--value: 91%"></i></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
